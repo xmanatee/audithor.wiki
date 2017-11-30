@@ -21,3 +21,4 @@ The main keypoints to think in advance:
 5) Model overview
 
 6) MISC
+    * http://neuralprediction.berkeley.edu/status.php

@@ -14,6 +14,7 @@ The main keypoints to think in advance:
     * https://www.cs.cmu.edu/~muli/file/emotion_embc09.pdf
     * https://www.emotiv.com/independent-studies/a-fractal-based-algorithm-of-emotion-recognition-from-eeg-using-arousal-valence-model/
     * http://iopscience.iop.org/article/10.1088/1742-6596/705/1/012051/pdf
+    * http://www.sciencedirect.com/science/article/pii/0013469487900253
 
 
 4) Experiment Design
@@ -22,3 +23,5 @@ The main keypoints to think in advance:
 
 6) MISC
     * http://neuralprediction.berkeley.edu/status.php
+    * https://www.google.com/patents/US6463328
+    * https://arxiv.org/pdf/1510.04738.pdf

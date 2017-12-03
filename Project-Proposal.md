@@ -14,7 +14,7 @@ The main keypoints to think in advance:
     Approx price: $800-$1300
 
 3) Interpretation of scan results
-    *** https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4117004/ ***
+    * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4117004/
     * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3759272/
     * http://themindlab.co.uk/detecting-emotions-with-eeg-patterns/
     * https://www.cs.cmu.edu/~muli/file/emotion_embc09.pdf

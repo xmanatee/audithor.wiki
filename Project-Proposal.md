@@ -10,6 +10,7 @@ The main keypoints to think in advance:
 2) EEG availability
     * https://www.emotiv.com/developer/#developerSupport
     * https://shop.openbci.com/collections/frontpage (http://openbci.com/)
+    
     Approx price: $800-$1300
 
 3) Interpretation of scan results

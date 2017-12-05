@@ -5,6 +5,10 @@
 The main keypoints to think in advance:
 
 1) Audio stimulus generation and modification technique.
+    * https://github.com/audiojs/audio-generator
+    * https://github.com/audiojs/audio
+    * https://github.com/Tonejs/Tone.js
+    * https://github.com/loov/jsfx
     * Easy to do even with JS and python, but more background on sound nature needed
 
 2) EEG availability
